@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OG image placeholder: ACO">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g fill="#6ea8fe">
+    <circle cx="1100" cy="80" r="40" opacity="0.25"/>
+    <circle cx="70" cy="560" r="70" opacity="0.25"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial" text-anchor="middle">
+    <text x="600" y="320" font-size="160" font-weight="800" fill="#e5e7eb">ACO</text>
+    <text x="600" y="380" font-size="28" fill="#9ca3af">A. Cihan Oraklı — Mechatronics & Software Engineering Student</text>
+  </g>
+</svg>
